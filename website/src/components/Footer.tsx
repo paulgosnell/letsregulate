@@ -6,7 +6,6 @@ export default function Footer() {
     { label: 'About', href: '#what-it-is' },
     { label: 'How It Works', href: '#how-it-works' },
     { label: 'For Schools', href: '#audiences' },
-    { label: 'Contact', href: '#cta' },
   ];
 
   return (
