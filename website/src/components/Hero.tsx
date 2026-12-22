@@ -117,11 +117,11 @@ export default function Hero() {
                                     playsInline
                                 >
                                     <source
-                                        src="https://wgrqgcwabpebxtkwmnkb.supabase.co/storage/v1/object/public/video/lumna.mov"
+                                        src="/videos/luma.mov"
                                         type="video/quicktime"
                                     />
                                     <source
-                                        src="https://wgrqgcwabpebxtkwmnkb.supabase.co/storage/v1/object/public/video/lumna.mov"
+                                        src="/videos/luma.mov"
                                         type="video/mp4"
                                     />
                                 </video>

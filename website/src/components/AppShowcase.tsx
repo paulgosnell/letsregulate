@@ -49,7 +49,7 @@ export default function AppShowcase() {
                       playsInline
                     >
                       <source
-                        src="https://wgrqgcwabpebxtkwmnkb.supabase.co/storage/v1/object/public/video/Bubble_Character_Animation_Request.mp4"
+                        src="/videos/bubble-character.mp4"
                         type="video/mp4"
                       />
                       Your browser does not support the video tag.
